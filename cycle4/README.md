@@ -1,25 +1,27 @@
-# Cycle 4 — Python Programming
+# Cycle 4 — Object-Oriented Programming
 
-Cycle 4 contains programs on classes and practical object-oriented models, including books, bank accounts, rectangles, and time.
+Cycle 4 practices classes and object-oriented programming through geometry, bank accounts, time values, and inheritance.
 
 ## Course Outcome 4 (CO4)
 
-See [CO4](CO4/README.md) for the experiment guide and links to the programs.
+See the [CO4 experiment guide](CO4/README.md) for the aims and program links.
 
 ## Experiments
 
-| Program | Topic |
-|---|---|
-| [book.py](book.py) | Book-related program |
-| [c4Bank.py](c4Bank.py) | Bank account exercise |
-| [c4Rect.py](c4Rect.py) | Rectangle exercise |
-| [c4p1.py](c4p1.py) | Additional Cycle 4 program |
-| [time.py](time.py) | Time-related program |
+| No. | Aim | Program |
+|---:|---|---|
+| 1 | Create rectangles, calculate area and perimeter, and compare their areas | [c4p1.py](c4p1.py) |
+| 2 | Create a bank account with deposit and withdrawal methods | [c4Bank.py](c4Bank.py) |
+| 3 | Compare rectangle areas using private attributes and the `<` operator | [c4Rect.py](c4Rect.py) |
+| 4 | Add two time values by overloading the `+` operator | [time.py](time.py) |
+| 5 | Display Python book details using inheritance and method overriding | [book.py](book.py) |
 
-## Running a program
+## Run an experiment
 
-Use Python 3 from this directory, for example:
+From this directory, run the program you want with Python 3. For example:
 
-    python3 book.py
+```bash
+python3 c4p1.py
+```
 
-Replace the filename with the program you want to run.
+Some programs prompt for values in the terminal.
