@@ -1,157 +1,60 @@
-# 🐍 Python Programming Laboratory
+# Python Programming Laboratory 🐍
 
-A cycle-wise collection of Python laboratory exercises completed as part of my MCA coursework. The repository covers Python fundamentals, data structures, strings, functions, modules, object-oriented programming, file handling, and CSV processing.
+A personal course notebook for the Python programs I’ve written during my MCA studies. The exercises move from small command-line problems to packages, classes, and working with files.
 
----
+> **Quick start:** choose a cycle below, open its guide, and run an exercise with Python 3.
 
-## 📋 Table of Contents
+## The learning path
 
-- [Cycle 1: Python Basics and Data Structures](#-cycle-1-python-basics-and-data-structures)
-- [Cycle 2: Functions, Strings, and Patterns](#-cycle-2-functions-strings-and-patterns)
-- [Cycle 3: Modules and Packages](#-cycle-3-modules-and-packages)
-- [Cycle 4: Classes and Practical Models](#-cycle-4-classes-and-practical-models)
-- [Cycle 5: File Handling and CSV](#-cycle-5-file-handling-and-csv)
-- [How to Run](#-how-to-run)
+| Stage | What I practiced | Start here |
+|---|---|---|
+| **01 · Build the basics** | Numbers, decisions, strings, lists, and dictionaries | [Cycle 1 guide](cycle1/README.md) · [CO1](cycle1/CO1/README.md) |
+| **02 · Solve with patterns** | Sequences, loops, string operations, and lambda functions | [Cycle 2 guide](cycle2/README.md) · [CO2](cycle2/CO2/README.md) |
+| **03 · Organize code** | Built-in modules, imports, packages, and graphics exercises | [Cycle 3 guide](cycle3/README.md) · [CO3](cycle3/CO3/README.md) |
+| **04 · Model with classes** | Book, bank account, rectangle, and time exercises | [Cycle 4 guide](cycle4/README.md) · [CO4](cycle4/CO4/README.md) |
+| **05 · Work with data** | Text files and CSV rows, columns, and dictionaries | [Cycle 5 guide](cycle5/README.md) · [CO5](cycle5/CO5/README.md) |
 
----
+## A few starting points
 
-## 🔄 Cycle 1: Python Basics and Data Structures
+- [Leap year checker](cycle1/01_leapYear.py) — a first look at input and conditions
+- [Character frequency](cycle2/25_char_frequency.py) — count and organize string data
+- [Graphics package](cycle3/graphics/) — explore a small multi-file package
+- [Bank account exercise](cycle4/c4Bank.py) — practice a practical class model
+- [Read CSV rows](cycle5/CO5/03_read_csv_rows.py) — get started with tabular data
 
-**Focus:** Core Python, numeric operations, strings, lists, dictionaries, and basic problem solving.
+For the full program list and any exercise-specific notes, use the cycle guides above. The [CO guides](#the-learning-path) link to the corresponding experiments and source files.
 
-See the [Cycle 1 guide](cycle1/README.md) and [CO1 experiment guide](cycle1/CO1/README.md).
+## Run an exercise
 
-| Program | Topic |
-|---|---|
-| [01_leapYear.py](cycle1/01_leapYear.py) | Check leap years |
-| [big_3.py](cycle1/big_3.py) | Find the largest of three values |
-| [gcd.py](cycle1/gcd.py) | Calculate the greatest common divisor |
-| [area_of_circle.py](cycle1/area_of_circle.py) | Calculate the area of a circle |
-| [02_countVowels.py](cycle1/02_countVowels.py) | Work with vowels in a string |
-| [02_ordinalValue.py](cycle1/02_ordinalValue.py) | Display character ordinal values |
-| [02_square_of_n_nos.py](cycle1/02_square_of_n_nos.py) | Generate squares of numbers |
-| [count_A.py](cycle1/count_A.py) | Count character occurrences |
-| [occurence_of_word.py](cycle1/occurence_of_word.py) | Count word occurrences |
-| [replace_with_$.py](cycle1/replace_with_$.py) | Replace selected characters in a string |
-| [swap_char.py](cycle1/swap_char.py) | Swap characters in a string |
-| [string_first_last.py](cycle1/string_first_last.py) | Work with first and last characters |
-| [extension_of_filename.py](cycle1/extension_of_filename.py) | Extract a filename extension |
-| [dis_first_last.py](cycle1/dis_first_last.py) | Display selected list elements |
-| [create_list_even.py](cycle1/create_list_even.py) | Create a list of even numbers |
-| [list_of_integers.py](cycle1/list_of_integers.py) | Process a list of integers |
-| [list_of_nums.py](cycle1/list_of_nums.py) | Work with a numeric list |
-| [filtering_integers.py](cycle1/filtering_integers.py) | Filter integer values |
-| [merge_dic.py](cycle1/merge_dic.py) | Merge dictionaries |
-| [sort_dictionary.py](cycle1/sort_dictionary.py) | Sort dictionary entries |
-| [colors.py](cycle1/colors.py) | Work with color values |
-| [n.py](cycle1/n.py) | Additional Cycle 1 exercise |
+You’ll need Python 3. From the repository root, run a script by giving its path:
 
----
+```bash
+python3 --version
+python3 cycle1/01_leapYear.py
+```
 
-## 🔄 Cycle 2: Functions, Strings, and Patterns
+For example, to run a Cycle 5 CSV exercise:
 
-**Focus:** Mathematical problems, sequences, string processing, patterns, and lambda expressions.
+```bash
+python3 cycle5/CO5/03_read_csv_rows.py
+```
 
-See the [Cycle 2 guide](cycle2/README.md) and [CO2 experiment guide](cycle2/CO2/README.md).
+Some programs prompt for input or use sample files. Package exercises rely on their folder structure, so keep related files together when running them.
 
-| Program | Topic |
-|---|---|
-| [20_factorial.py](cycle2/20_factorial.py) | Calculate a factorial |
-| [21_Fibonocci.py](cycle2/21_Fibonocci.py) | Generate a Fibonacci sequence |
-| [22_sum_of_list.py](cycle2/22_sum_of_list.py) | Sum values in a list |
-| [23_perfect_square.py](cycle2/23_perfect_square.py) | Work with perfect squares |
-| [24_pyramid.py](cycle2/24_pyramid.py) | Print a pyramid pattern |
-| [25_char_frequency.py](cycle2/25_char_frequency.py) | Count character frequency |
-| [26_end_of_a_string.py](cycle2/26_end_of_a_string.py) | Process string suffixes |
-| [27_long_word.py](cycle2/27_long_word.py) | Find or process a long word |
-| [28_pattern.py](cycle2/28_pattern.py) | Generate a pattern |
-| [29_factors.py](cycle2/29_factors.py) | Find factors of a number |
-| [30_area_using_lambda.py](cycle2/30_area_using_lambda.py) | Calculate areas using a lambda function |
+## Repository map
+
+```text
+cycle1/   Python basics and data structures
+cycle2/   sequences, strings, functions, and patterns
+cycle3/   modules, packages, and graphics exercises
+cycle4/   classes and practical models
+cycle5/   text-file and CSV exercises
+```
+
+## About this collection
+
+This repository records coursework and practice exercises. The cycle and course outcome guides describe the programs included here. For formally approved course outcome wording, refer to the official course materials.
 
 ---
 
-## 🔄 Cycle 3: Modules and Packages
-
-**Focus:** Python's built-in modules, packages, and graphics exercises.
-
-See the [Cycle 3 guide](cycle3/README.md) and [CO3 experiment guide](cycle3/CO3/README.md).
-
-| Program or folder | Description |
-|---|---|
-| [31_buildInPackages.py](cycle3/31_buildInPackages.py) | Exercises with built-in packages |
-| [main.py](cycle3/main.py) | Main package exercise |
-| [graphics](cycle3/graphics/) | Circle, rectangle, cuboid, and sphere modules |
-| [unimportant](cycle3/unimportant/) | Supporting module exercises |
-
-Keep the package folders together when running package-based programs so Python can locate the local modules.
-
----
-
-## 🔄 Cycle 4: Classes and Practical Models
-
-**Focus:** Object-oriented programming through book, bank account, rectangle, and time exercises.
-
-See the [Cycle 4 guide](cycle4/README.md) and [CO4 experiment guide](cycle4/CO4/README.md).
-
-| Program | Topic |
-|---|---|
-| [book.py](cycle4/book.py) | Book-related class exercise |
-| [c4Bank.py](cycle4/c4Bank.py) | Bank account exercise |
-| [c4Rect.py](cycle4/c4Rect.py) | Rectangle exercise |
-| [c4p1.py](cycle4/c4p1.py) | Additional Cycle 4 program |
-| [time.py](cycle4/time.py) | Time-related exercise |
-
----
-
-## 🔄 Cycle 5: File Handling and CSV
-
-**Focus:** Reading and writing text files and processing CSV data.
-
-See the [Cycle 5 guide](cycle5/README.md) and [CO5 experiment guide](cycle5/CO5/README.md).
-
-| Experiment | Description |
-|---:|---|
-| [Read lines into a list](cycle5/CO5/01_read_file_lines_to_list.py) | Read a text file line by line |
-| [Copy odd-numbered lines](cycle5/CO5/02_copy_odd_lines.py) | Copy selected lines into another file |
-| [Read CSV rows](cycle5/CO5/03_read_csv_rows.py) | Read CSV rows as lists |
-| [Read selected CSV columns](cycle5/CO5/04_read_csv_columns.py) | Select and display CSV columns |
-| [Write a dictionary to CSV](cycle5/CO5/05_dictionary_to_csv.py) | Write dictionary data to a CSV file and read it back |
-
----
-
-## 🚀 How to Run
-
-1. Install Python 3 and confirm it is available:
-
-   ```bash
-   python3 --version
-   ```
-
-2. Open the folder containing the program you want to run.
-
-3. Run a script with Python 3. For example, from the repository root:
-
-   ```bash
-   python3 cycle1/01_leapYear.py
-   ```
-
-   Or run a Cycle 5 exercise from its folder:
-
-   ```bash
-   cd cycle5/CO5
-   python3 01_read_file_lines_to_list.py
-   ```
-
-Some programs ask for input in the terminal or use local sample files. See the relevant cycle or CO guide for instructions. Keep the directory structure intact when running package-based exercises.
-
----
-
-## 📚 Course Outcome Guides
-
-Each cycle includes a course outcome (CO) guide with experiment details and links to the related source files. The guides document the contents of this repository; consult official course materials for formally approved course outcome wording.
-
----
-
-## 📄 License
-
-This repository is maintained as a course laboratory collection. Refer to the repository owner for reuse and distribution permissions.
+*Maintained as a learning project.*
